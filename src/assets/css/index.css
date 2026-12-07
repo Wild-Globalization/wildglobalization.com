@@ -841,6 +841,12 @@ button:focus-visible {
 	line-height: 1;
 }
 
+.footer-feed-link svg {
+	width: 14px;
+	height: 14px;
+	fill: currentColor;
+}
+
 .footer-feed-link:hover {
 	color: var(--secondary);
 }

@@ -127,7 +127,8 @@ export default {
 		script: [{ src: '/assets/js/index.js', defer: true }],
 		meta: [
 			{ name: 'color-scheme', content: 'dark' },
-			{ name: 'theme-color', content: '#11151f' }
+			{ name: 'theme-color', content: '#11151f' },
+			{ name: 'fediverse:creator', content: '@whitestone@beep.town' }
 		]
 	},
 	seo: {
@@ -158,7 +159,10 @@ export default {
 				name: 'The Wild Globalization Project',
 				url: `${canonicalSiteUrl}/`,
 				logo: `${canonicalSiteUrl}/assets/img/logo.png`,
-				sameAs: ['https://explore.wildglobalization.com/'],
+				sameAs: [
+					'https://explore.wildglobalization.com/',
+					'https://beep.town/@whitestone'
+				],
 				founder: { '@id': `${canonicalSiteUrl}/#gary-bedford` }
 			},
 			{
